@@ -3,11 +3,11 @@
 	"type":	"addin",
 	"author":	"SaiRev",
 	"description":	{
-		"":	"Go to Home View command"
+		"":	"Instantly resets the active 3D viewport to your saved Home View — just like clicking the house icon on the ViewCube, but assignable to any keyboard shortcut."
 	},
-	"version":	"",
-	"runOnStartup":	false,
-	"supportedOS":	"mac",
+	"version":	"1.0.0",
+	"runOnStartup":	true,
+	"supportedOS":	"win,mac",
 	"editEnabled":	true,
-	"iconFilename":	"AddInIcon.svg"
+	"iconFilename":	"home.svg"
 }

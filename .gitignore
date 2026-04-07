@@ -1,2 +1,13 @@
+# Local IDE / environment
 .env
-.vscode
+.vscode/
+
+# Python bytecode
+__pycache__/
+*.py[cod]
+
+# macOS metadata
+.DS_Store
+
+# Distribution archives (not part of source)
+*.zip
